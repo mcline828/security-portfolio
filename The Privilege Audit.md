@@ -97,6 +97,8 @@ This investigation showed me how easily important access details can fall into t
 
 Most importantly, **the principle of least privilege and regular permission audits are critical** to maintaining a secure Azure environment. Identifying excessive access is only part of the job; organizations also need to validate who still requires that access, review how privileges are activated, and remove permissions that are no longer necessary.
 
-## Skills Demonstrated
+---
 
-Azure RBAC · Identity and Access Management (IAM) · Azure CLI · Azure Cloud Shell · Azure Resource Graph · KQL · Privileged Identity Management (PIM) · Access Reviews · Least Privilege · Cloud Security Auditing
+**Skills Demonstrated:** `Azure RBAC` · `Identity and Access Management (IAM)` · `Azure CLI` · `Azure Cloud Shell` · `Azure Resource Graph` · `KQL` · `Privileged Identity Management (PIM)` · `Access Reviews` · `Least Privilege` · `Cloud Security Auditing`
+
+*Investigation performed in a live Azure training environment using read-only permissions and authorized PIM activation.*
