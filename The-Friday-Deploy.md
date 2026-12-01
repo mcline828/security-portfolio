@@ -199,4 +199,8 @@ This investigation reinforced three important principles of cloud security:
 
 Identifying security weaknesses is only part of the responsibility of a cybersecurity professional. Understanding their severity, prioritizing remediation, and effectively communicating risk to organizational leadership are equally important.
 
-Skills Demonstrated: Microsoft Azure · Azure Functions · Azure Blob Storage · Managed Identities · Azure RBAC · Cloud Security · Security Configuration Auditing · Baseline Analysis · Exposure Validation · Risk Assessment · Remediation Prioritization · Technical Documentation
+---
+
+**Skills Demonstrated:** `Microsoft Azure` · `Azure Functions` · `Azure Blob Storage` · `Managed Identities` · `Azure RBAC` · `Cloud Security` · `Security Configuration Auditing` · `Baseline Analysis` · `Exposure Validation` · `Risk Assessment` · `Remediation Prioritization` · `Technical Documentation`
+
+*Investigation performed in a live Azure training environment using read-only permissions.*
