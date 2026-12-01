@@ -122,6 +122,8 @@ Ultimately, this investigation reinforced the importance of **least privilege, r
 
 ---
 
-**Skills Demonstrated:** Microsoft Entra ID · OAuth 2.0 · Cloud Security · Identity and Access Management · Incident Investigation · Application Permissions · Persistence Analysis · Technical Documentation
+---
 
-*This investigation was conducted in a live, multi-user Microsoft Azure training environment using read-only permissions to prevent unintended changes to the environment or alteration of potential evidence.*
+**Skills Demonstrated:** `Microsoft Entra ID` · `OAuth 2.0` · `Cloud Security` · `Identity and Access Management` · `Incident Investigation` · `Application Permissions` · `Persistence Analysis` · `Technical Documentation`
+
+*Investigation performed in a live Azure training environment using read-only permissions.*
