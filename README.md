@@ -14,7 +14,7 @@ Contact: mitchcline@gmail.com · https://www.linkedin.com/in/mitch-cline/
 | 2 | The Stolen Identity | App registration attack kill chain (Entra ID) | [The Stolen Identity](The%20Stolen%20Identity.md)|
 | 3 | Privilege Audit | RBAC and least privilege | [The Privilege Audit](The%20Privilege%20Audit.md)|
 | 4 | Spin Up and Lock Down | Compute attack surface | [The Friday Deploy](The-Friday-Deploy.md)|
-| 5 | Network the Operative | Network segmentation | coming, week 5 |
+| 5 | The Network Trace | Network segmentation | [The Network Trace](The-Network-Trace.md) |
 | 6 | Bucket Looting | Storage exposure hunting | coming, week 6 |
 | 7 | Find the Anomaly | Log analysis and KQL | coming, week 7 |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
