@@ -12,7 +12,7 @@ I was tasked with tracing the network path between the application workload and 
 
 The investigation was conducted through the Azure Portal using Reader permissions within a live Azure training tenant. I reviewed the network configuration without modifying any resources.
 
-![Investigation methodology](images/5.0.webp)
+![Investigation methodology](images/5.0.png)
 
 ## The Trace
 
@@ -20,7 +20,7 @@ The investigation was conducted through the Azure Portal using Reader permission
 
 I reviewed the subnet configuration within `vnet-lab-chap5` and identified the address range assigned to `snet-workload`. I also identified the associated network security group and route table. This established where the application traffic originates and which network controls govern its communication.
 
-![Virtual network configuration](images/5.1.webp)
+![Virtual network configuration](images/5.1.png)
 
 *Figure 5.1 — Workload subnet and its associated network security group and route table.*
 
@@ -28,7 +28,7 @@ I reviewed the subnet configuration within `vnet-lab-chap5` and identified the a
 
 I reviewed the inbound and outbound security rules within `nsg-lab-workload`. The inbound configuration permits HTTPS traffic over TCP port 443 from a single trusted IP address at priority 310, while a deny rule at priority 4000 blocks other inbound internet traffic. Azure evaluates lower priority numbers first. No custom outbound rules were configured, allowing storage-bound traffic through the default `AllowVnetOutBound` rule.
 
-![Network security group rules](images/5.2.webp)
+![Network security group rules](images/5.2.png)
 
 *Figure 5.2 — Inbound security rules restricting internet access to the workload.*
 
@@ -36,7 +36,7 @@ I reviewed the inbound and outbound security rules within `nsg-lab-workload`. Th
 
 I examined `rt-lab-workload` and identified a single user-defined route (UDR) directing `0.0.0.0/0` traffic through a virtual appliance for inspection. This configuration is known as forced tunneling. However, Azure selects routes based on the longest matching prefix. In this configuration, the private endpoint's `/32` system route takes precedence over the default `/0` route, allowing storage-bound traffic to bypass the virtual appliance.
 
-![Route table configuration](images/5.3.webp)
+![Route table configuration](images/5.3.png)
 
 *Figure 5.3 — User-defined route directing default traffic through a virtual appliance.*
 
@@ -44,7 +44,7 @@ I examined `rt-lab-workload` and identified a single user-defined route (UDR) di
 
 Although public network access was disabled on the storage account, I identified an associated private endpoint, `pe-lab-storage`. Reviewing its DNS configuration revealed a private IP address assigned to a network interface within the workload subnet. This provides private network connectivity to the storage account and identifies the destination associated with the `/32` system route discussed in the previous step. Access to stored data still requires appropriate authorization.
 
-![Private endpoint configuration](images/5.4.webp)
+![Private endpoint configuration](images/5.4.png)
 
 *Figure 5.4 — Private endpoint DNS configuration and associated network interface.*
 
@@ -52,7 +52,7 @@ Although public network access was disabled on the storage account, I identified
 
 Finally, I reviewed the private DNS zone and located an A record corresponding to the storage account. The record pointed to the same private IP address identified in the previous step. When the application requests the storage account by name, Azure DNS follows the public CNAME to the Private Link hostname, which the linked private DNS zone resolves to the endpoint's private IP address.
 
-![Private DNS record](images/5.5.webp)
+![Private DNS record](images/5.5.png)
 
 *Figure 5.5 — Private DNS A record associated with the storage account.*
 
